@@ -1,0 +1,11 @@
+
+{
+  "name": "trustrail",
+  "version": "1.0.0",
+  "description": "A safe and reliable AI integration proof of concept",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
